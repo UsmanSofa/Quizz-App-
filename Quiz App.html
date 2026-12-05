@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="wrap">
+
+    <section id="home" class="card screen active">
+      <h1>Test your <span>web dev</span> skills</h1>
+      <p>A quick quiz covering the building blocks of modern front-end development. Pick one answer per question and see
+        how you score at the end.</p>
+      <div class="topics">
+        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span
+          class="chip">Media Queries</span><span class="chip">JavaScript</span>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>25</b><small>Questions</small></div>
+        <div class="stat"><b>30 sec</b><small>Per question</small></div>
+        <div class="stat"><b>12:30</b><small>Total time</small></div>
+      </div>
+      <ul class="rules">
+        <li>Each question has 30 seconds. When time runs out, the quiz moves on.</li>
+        <li>You can’t go back to a previous question.</li>
+        <li>You can skip a question without choosing an answer.</li>
+      </ul>
+      <button class="btn big" id="startBtn">Start quiz</button>
+    </section>
+
+    <section id="quiz" class="card screen">
+      <div class="top">
+        <span id="qCount">Question 1 of 25</span>
+        <span class="muted">Time left in quiz: <b id="totalLeft">12:30</b></span>
+      </div>
+      <div class="bar" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="750"><i
+          id="totalBar"></i></div>
+      <div class="qtimer">
+        <div class="bar"><i id="qBar" style="width:100%"></i></div>
+        <div class="secs" id="secs">30s</div>
+      </div>
+      <span class="topic" id="topic"></span>
+      <h2 class="q" id="qText"></h2>
+      <div class="opts" id="opts"></div>
+      <div class="foot">
+        <button class="btn" id="actionBtn">Next question</button>
+      </div>
+    </section>
+
+    <section id="result" class="card screen center">
+      <div class="ring" id="ring" style="--p:0">
+        <div id="pct">0%</div>
+      </div>
+      <h1 id="rTitle">Quiz complete</h1>
+      <p id="rMsg"></p>
+      <div class="stats">
+        <div class="stat"><b id="rOk" style="color:var(--ok)">0</b><small>Correct</small></div>
+        <div class="stat"><b id="rBad" style="color:var(--bad)">0</b><small>Wrong</small></div>
+        <div class="stat"><b id="rSkip" style="color:var(--warn)">0</b><small>Skipped</small></div>
+      </div>
+      <p id="rTime"></p>
+      <div class="acts">
+        <button class="btn" id="retryBtn">Try again</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="js/script.js"> </script>
+</body>
+
+</html>
