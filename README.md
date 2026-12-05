@@ -102,8 +102,6 @@ Watch the recorded demonstration of the Quiz App:
 
 [**▶ Watch Quiz App Demo Video**](video/Recording%202026-12-05%20155447.mp4)
 
-> Keep the `video` folder alongside this README file. The demo link is a relative path, so it will work when the project folder structure is preserved.
-
 ## Notes
 
 - The quiz does not allow returning to a previous question.
